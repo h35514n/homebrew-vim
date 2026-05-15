@@ -1,5 +1,5 @@
 class Vim < Formula
-  desc "Vi 'workalike' with many additional features"
+  desc "Vim v9.2, with +clipboard"
   homepage "https://www.vim.org/"
   # vim should only be updated every 50 releases on multiples of 50
   url "https://github.com/vim/vim/archive/refs/tags/v9.2.0450.tar.gz"
@@ -83,6 +83,7 @@ class Vim < Formula
                           "--enable-python3interp",
                           "--disable-gui",
                           "--without-x",
+                          "--with-features=huge",
                           "--enable-luainterp",
                           "--with-lua-prefix=#{Formula["lua@5.4"].opt_prefix}"
     system "make"
